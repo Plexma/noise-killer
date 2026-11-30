@@ -1,3 +1,16 @@
+## [2026-11-30] - Rotierender Wartungs-Check (KW 49): 3 Domains nachgebessert
+
+Wöchentlicher Rotations-Audit (KW 49, Bucket-Index 4): tagesspiegel.de, tarnkappe.info, taz.de, theverge.com, tomsguide.com, tracker.gg, transfermarkt.de, wikipedia.org, wiwo.de, wowhead.com, zdfheute.de, zeit.de – jeweils aktueller Artikel gegen das DOM geprüft, Regeln einzeln auf Treffer getestet.
+
+### Behoben – Underblocking (fehlender Filter)
+- **tracker.gg**: Desktop-/Mobile-App-Promo-Karussell („Know your enemy. Download Now") und Sektion „The Tracker experience you love, for your desktop" auf den Spielseiten-Startseiten (`div.app-card:has(a[href*="download.overwolf.com"])`, `section.v3-site-container:has(a[href*="download.overwolf.com"])`).
+- **wiwo.de**: „Bei Google bevorzugen"-Button in der Artikel-Toolbar (`hmg-button-link:has(> a[href*="google.com/preferences/source"])`); die alte Regel `app-google-preferred-source` greift im neuen Layout nicht mehr. Lesezeit/Teilen/Drucken/Merkliste bleiben.
+- **zeit.de**: In den Artikeltext injizierte Sonderprojekt-Teaser („NS-Frauenschaft: Hitlers Helferinnen", `div.zoner-injection:has(> div[data-render$="-teaser"])`).
+
+### Hinweise
+- Sauber, keine Änderung: **tagesspiegel.de**, **tarnkappe.info**, **taz.de**, **theverge.com**, **tomsguide.com**, **transfermarkt.de**, **wikipedia.org**, **wowhead.com**, **zdfheute.de**.
+- Beobachtet, nicht geändert: **taz.de** Rubrikerklärungs-Box „taz debatte" unter Kommentaren (redaktioneller Rubrik-Hinweis, kein klarer Noise).
+
 ## [2026-11-23] - Rotierender Wartungs-Check (KW 48): 3 Domains nachgebessert
 
 Wöchentlicher Rotations-Audit (KW 48, Bucket-Index 3): stadt-bremerhaven.de, startpage.com, steamdb.info, sueddeutsche.de, sz-magazin.sueddeutsche.de, t-online.de, tagesschau.de, tagesspiegel.de, tarnkappe.info, taz.de, theverge.com, tomsguide.com. Zusätzlich (Bucket-Rechenfehler zu Beginn des Laufs) geprüft: mydealz.de, myhermes.de, n-tv.de, ndr.de, pcgameshardware.de, raider.io, rbb24.de, spiegel.de, sportdaten.spiegel.de, sportschau.de.

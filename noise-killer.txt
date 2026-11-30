@@ -3,7 +3,7 @@
 ! Zweck: Entschlackung von Nachrichtenseiten & anderen Webseiten
 ! Entfernt: Inline-Eigenwerbung, "Mehr zum Thema", Artikel-Empfehlungen,
 !           Footer, Newsletter-Boxen, Kommentarbereiche, Social-Bars
-! Erstellt: 2026-03-15 | Letzte Prüfung: 2026-11-16 (Vollaudit: Startseite + Artikel je Domain)
+! Erstellt: 2026-03-15 | Letzte Prüfung: 2026-11-30 (Vollaudit: Startseite + Artikel je Domain)
 ! ==========================================================================
 
 ! --------------------------------------------------------------------------
@@ -330,6 +330,11 @@ tracker.gg##a.profile-hint
 tracker.gg##footer
 ! BUGFIX 2026-11-02 (Rotations-Audit, Vollauf): Sponsoren-Logoleiste "Our Partners" auf der Startseite war ungeblockt
 tracker.gg##div.landing__sidebar > div.partners
+! BUGFIX 2026-11-30 (Rotations-Audit KW 49): Spielseiten-Startseiten (z. B. /valorant): Desktop-App-Promo-Karussell
+!   ("Know your enemy. Download Now" / Mobile-App) und Sektion "The Tracker experience you love, for your desktop"
+!   mit Overwolf-Download-Link waren ungeblockt (Eigenwerbung)
+tracker.gg##div.app-card:has(a[href*="download.overwolf.com"])
+tracker.gg##section.v3-site-container:has(a[href*="download.overwolf.com"])
 
 ! --------------------------------------------------------------------------
 ! Amazon DE
@@ -1728,6 +1733,10 @@ www.wiwo.de##app-storyline-element:has(> app-storyline-teaser)
 ! BUGFIX 2026-09-21: Outbrain-Recommendation-Widget (app-outbrain) am Artikelende
 !   war ungeblockt - Underblocking, siehe "Immer entfernen": Outbrain-Widgets.
 www.wiwo.de##app-outbrain
+! BUGFIX 2026-11-30 (Rotations-Audit KW 49): "Bei Google bevorzugen"-Button in der Artikel-Toolbar (Meta-Zeile unter
+!   der Headline) war ungeblockt - app-google-preferred-source greift im neuen Layout nicht mehr. Nur der Button wird
+!   entfernt, Lesezeit/Teilen/Drucken/Merkliste bleiben (Artikel-Toolbar-Regel).
+www.wiwo.de##hmg-button-link:has(> a[href*="google.com/preferences/source"])
 
 ! --------------------------------------------------------------------------
 ! Wowhead
@@ -1881,3 +1890,7 @@ www.zeit.de##dialog.footerbar
 www.zeit.de##section.cp-area--shop
 www.zeit.de##aside.joblisting
 www.zeit.de##aside.studylisting
+! BUGFIX 2026-11-30 (Rotations-Audit KW 49): In den Artikeltext injizierte Sonderprojekt-Teaser (zoner-injection,
+!   z. B. "NS-Frauenschaft: Hitlers Helferinnen") waren ungeblockt (Eigenwerbung/Empfehlungs-Box). Wrapper nur mit
+!   Teaser-Kind blocken, damit andere Injections (Infoboxen, Grafiken) unberührt bleiben.
+www.zeit.de##div.zoner-injection:has(> div[data-render$="-teaser"])
