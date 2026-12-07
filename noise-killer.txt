@@ -1037,6 +1037,9 @@ www.n-tv.de##div[class*="widget-menu-ads-linklist_wrapper"]
 !         Breadcrumb-Navigation (nav#breadcrumb) blockiert.
 ! --------------------------------------------------------------------------
 www.ndr.de##div.campaign-banner
+! BUGFIX 2026-12-07: Benefiz-Banner im Artikel ("Benefizaktion für die mentale Gesundheit junger Menschen",
+!   section.promobanner, ~330px) war ungeblockt; section.contentbox trifft ihn nicht.
+www.ndr.de##section.promobanner
 ! Hinzugefügt: 2026-06-14
 !   „Machen Sie NDR.de zu Ihrer bevorzugten Nachrichten-Quelle bei Google" –
 !   Google-Preferred-Source-Promo-Infobox am Artikelende. Auf den Link zur ARD-

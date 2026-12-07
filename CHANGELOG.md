@@ -1,3 +1,8 @@
+## [2026-12-07] - ndr.de: Benefiz-Banner im Artikel
+
+### Behoben
+- **ndr.de**: Großes Benefiz-Banner („Benefizaktion für die mentale Gesundheit junger Menschen", `section.promobanner`) im Artikeltext blockiert.
+
 ## [2026-12-07] - Rotierender Wartungs-Check (KW 50): 2 Domains nachgebessert
 
 Wöchentlicher Rotations-Audit (KW 50, Bucket-Index 0): 9to5google.com, 9to5mac.com, amazon.de, androidauthority.com, arstechnica.com, buffed.de, computerbase.de, de.ifixit.com, derstandard.at, derstandard.de, deutschlandfunk.de, dhl.de – jeweils aktueller Artikel gegen das DOM geprüft, Regeln einzeln auf Treffer getestet.
