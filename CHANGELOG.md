@@ -1,3 +1,16 @@
+## [2026-12-07] - Rotierender Wartungs-Check (KW 50): 2 Domains nachgebessert
+
+Wöchentlicher Rotations-Audit (KW 50, Bucket-Index 0): 9to5google.com, 9to5mac.com, amazon.de, androidauthority.com, arstechnica.com, buffed.de, computerbase.de, de.ifixit.com, derstandard.at, derstandard.de, deutschlandfunk.de, dhl.de – jeweils aktueller Artikel gegen das DOM geprüft, Regeln einzeln auf Treffer getestet.
+
+### Behoben – Underblocking (fehlender Filter)
+- **9to5google.com**: „Top comment by …"-Kommentar-Teaser am Artikelende (`div.top-comment`).
+- **deutschlandfunk.de**: Im Artikeltext eingestreute Empfehlungs-Teaser und Eigenwerbung „Preferred Sources – Mehr Deutschlandfunk in der Google-Suche" (`div.b-article-extended-emphasis.is-teaser-list`, `…is-teaser-group`). Das Inhaltsverzeichnis bleibt.
+
+### Hinweise
+- Sauber, keine Änderung: **9to5mac.com**, **amazon.de**, **androidauthority.com**, **arstechnica.com**, **buffed.de**, **de.ifixit.com**, **dhl.de**, **computerbase.de**.
+- Nicht prüfbar: **derstandard.at**, **derstandard.de** (Consent-Wall verdeckt den Inhalt; Zustimmung im automatisierten Lauf nicht erteilt).
+- Beobachtet, nicht geändert: **computerbase.de** Umfragen (`figure.poll`) im Artikel (redaktioneller Inhalt, kein klarer Noise).
+
 ## [2026-11-30] - Rotierender Wartungs-Check (KW 49): 3 Domains nachgebessert
 
 Wöchentlicher Rotations-Audit (KW 49, Bucket-Index 4): tagesspiegel.de, tarnkappe.info, taz.de, theverge.com, tomsguide.com, tracker.gg, transfermarkt.de, wikipedia.org, wiwo.de, wowhead.com, zdfheute.de, zeit.de – jeweils aktueller Artikel gegen das DOM geprüft, Regeln einzeln auf Treffer getestet.

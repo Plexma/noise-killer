@@ -38,6 +38,8 @@
 9to5google.com##aside.sidebar
 9to5google.com##a.comments
 9to5google.com###comments
+! BUGFIX 2026-12-07: "Top comment by …"-Kommentar-Teaser am Artikelende (div.top-comment) blieb sichtbar.
+9to5google.com##div.top-comment
 9to5google.com##div.related-guides
 9to5google.com##div.author-bio
 9to5google.com##div.article__youtube-video
@@ -454,6 +456,11 @@ www.derstandard.de##div.teaser-postingcount
 ! Site-Footer ("Entdecken Sie den Deutschlandfunk" + Nav-Links)
 www.deutschlandfunk.de##footer.b-footer
 www.deutschlandfunk.de##article.b-thema-teaser-list
+! BUGFIX 2026-12-07: Im Artikeltext eingestreute Empfehlungs-Teaser (Beitrags-/Audio-Kacheln) und die
+!   Eigenwerbung "Preferred Sources" (div.b-article-extended-emphasis mit is-teaser-list/-group).
+!   Das Inhaltsverzeichnis nutzt is-anchorlink-just-text und bleibt unberührt.
+www.deutschlandfunk.de##div.b-article-extended-emphasis.is-teaser-list
+www.deutschlandfunk.de##div.b-article-extended-emphasis.is-teaser-group
 www.deutschlandfunk.de##h2.article-details-title:has(+ div.article-details-text > a:only-child)
 ! BUGFIX 2026-08-17: div.article-details-text:has(> a:only-child) (ohne Heading-Bindung) blockte
 !   echten Artikeltext – :only-child zählt nur Element-Kinder, nicht Textknoten, daher traf die
