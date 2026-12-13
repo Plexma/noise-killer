@@ -62,6 +62,8 @@
 9to5mac.com##aside.sidebar
 9to5mac.com##a.comments
 9to5mac.com###comments
+! BUGFIX 2026-12-13 (Rotations-Audit): "Top comment by …"-Kommentar-Teaser am Artikelende (div.top-comment) war ungeblockt.
+9to5mac.com##div.top-comment
 9to5mac.com##div.related-guides
 9to5mac.com##div.author-bio
 9to5mac.com##div.article__youtube-video
@@ -1849,6 +1851,8 @@ stadt-bremerhaven.de###cb-related-box
 !   Source-Promo (27px) in div.post-category. Nur den Anchor blockieren, da die
 !   Kategorie in derselben Zeile steht und erhalten bleiben soll.
 stadt-bremerhaven.de##a.cb-google-follow-meta
+! BUGFIX 2026-12-13 (Rotations-Audit): Google-Favoriten-Link ("Zu deinen Google-Favoriten hinzufügen") und Fehler-Melden-Link am Artikelende liegen jetzt in div.cb-post-actions (a.cb-google-follow-meta greift nicht mehr).
+stadt-bremerhaven.de##div.cb-post-actions
 ! Kommentare (Formular komplett)
 stadt-bremerhaven.de###comments
 ! Kommentarregeln / Moderationshinweis (außerhalb von #comments!)

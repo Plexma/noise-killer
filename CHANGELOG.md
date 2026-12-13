@@ -1,3 +1,15 @@
+## [2026-12-13] - Rotierender Wartungs-Check (KW 50): 2 Domains nachgebessert
+
+Wöchentlicher Rotations-Audit (KW 50, Bucket-Index 0): 9to5google.com, 9to5mac.com, arstechnica.com, de.ifixit.com, hsreplay.net, imgur.com, my.dpd.de, raider.io, sportdaten.spiegel.de, stadt-bremerhaven.de, steamdb.info, sz-magazin.sueddeutsche.de – jeweils aktueller Artikel gegen das DOM geprüft, Regeln einzeln auf Treffer getestet.
+
+### Behoben – Underblocking (fehlender Filter)
+- **9to5mac.com**: „Top comment by …"-Kommentar-Teaser am Artikelende (`div.top-comment`).
+- **stadt-bremerhaven.de**: Aktionsleiste am Artikelende mit Google-Favoriten-Link („Zu deinen Google-Favoriten hinzufügen") und Fehler-Melden-Link (`div.cb-post-actions`); die alte Regel `a.cb-google-follow-meta` greift nicht mehr.
+
+### Hinweise
+- Sauber, keine Änderung: **9to5google.com**, **arstechnica.com**, **de.ifixit.com**, **hsreplay.net**, **imgur.com**, **sportdaten.spiegel.de**, **steamdb.info**.
+- Weiterleitung / nicht prüfbar: **my.dpd.de** (leitet auf dpd.com um), **raider.io** (Cloudflare-Blockade HTTP 403), **sz-magazin.sueddeutsche.de** (leitet wie dokumentiert auf sueddeutsche.de/magazin um).
+
 ## [2026-12-07] - ndr.de: Benefiz-Banner im Artikel
 
 ### Behoben
