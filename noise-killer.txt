@@ -333,7 +333,8 @@ tracker.gg##a.profile-hint
 !   greift nur auf Spielseiten
 tracker.gg##footer
 ! BUGFIX 2026-11-02 (Rotations-Audit, Vollauf): Sponsoren-Logoleiste "Our Partners" auf der Startseite war ungeblockt
-tracker.gg##div.landing__sidebar > div.partners
+! BUGFIX 2026-12-14 (Rotations-Audit KW 51): div.landing__sidebar > div.partners greift nach Tailwind-Umbau nicht mehr (0 Treffer); über die Partner-Links gescoped
+tracker.gg##div:has(> div > div > a[href*="steelseries.com"]):has(> div > div > a[href*="overwolf.com"])
 ! BUGFIX 2026-11-30 (Rotations-Audit KW 49): Spielseiten-Startseiten (z. B. /valorant): Desktop-App-Promo-Karussell
 !   ("Know your enemy. Download Now" / Mobile-App) und Sektion "The Tracker experience you love, for your desktop"
 !   mit Overwolf-Download-Link waren ungeblockt (Eigenwerbung)

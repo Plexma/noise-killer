@@ -1,3 +1,14 @@
+## [2026-12-14] - Rotierender Wartungs-Check (KW 51): tracker.gg Sponsoren-Leiste
+
+Wöchentlicher Rotations-Audit (KW 51, Bucket-Index 1): sz-magazin.sueddeutsche.de, tarnkappe.info, taz.de, tracker.gg, wikipedia.org, amazon.de, androidauthority.com, buffed.de, computerbase.de, derstandard.at, derstandard.de – jeweils Startseite und aktuelle Artikel-/Produktseite gegen das DOM geprüft, Regeln einzeln auf Treffer getestet.
+
+### Behoben – Kaputter Selektor / Underblocking
+- **tracker.gg**: Sponsoren-Logoleiste „OUR PARTNERS" auf der Startseite (`div:has(> div > div > a[href*="steelseries.com"]):has(> div > div > a[href*="overwolf.com"])`); die alte Regel `div.landing__sidebar > div.partners` griff nach dem Tailwind-Umbau nicht mehr.
+
+### Hinweise
+- Sauber, keine Änderung: **tarnkappe.info**, **taz.de**, **wikipedia.org**, **amazon.de**, **androidauthority.com**, **buffed.de**, **computerbase.de**, **derstandard.at**, **derstandard.de**.
+- Weiterleitung: **sz-magazin.sueddeutsche.de** (leitet wie dokumentiert auf sueddeutsche.de/magazin um).
+
 ## [2026-12-13] - Rotierender Wartungs-Check (KW 50): 2 Domains nachgebessert
 
 Wöchentlicher Rotations-Audit (KW 50, Bucket-Index 0): 9to5google.com, 9to5mac.com, arstechnica.com, de.ifixit.com, hsreplay.net, imgur.com, my.dpd.de, raider.io, sportdaten.spiegel.de, stadt-bremerhaven.de, steamdb.info, sz-magazin.sueddeutsche.de – jeweils aktueller Artikel gegen das DOM geprüft, Regeln einzeln auf Treffer getestet.
