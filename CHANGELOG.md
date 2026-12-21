@@ -1,3 +1,13 @@
+## [2026-12-21] - Rotierender Wartungs-Check (KW 52): gamestar.de Google-Bevorzugen-Link
+
+Wöchentlicher Rotations-Audit (KW 52, Bucket-Index 2): faz.net, focus.de, gamestar.de, golem.de, handelsblatt.com, heise.de, ifun.de, iphone-ticker.de, lto.de, macrumors.com, mydealz.de, myhermes.de – jeweils aktueller Artikel bzw. Deal-Seite gegen das DOM geprüft, Regeln einzeln auf Treffer getestet.
+
+### Behoben – Underblocking (fehlender Filter)
+- **gamestar.de**: „GameStar bei Google bevorzugen"-Link in der Artikel-Byline-Zeile (`a[href*="google.com/preferences/source"]`, Klasse `seo-preference`) wird jetzt blockiert.
+
+### Hinweise
+- Sauber, keine Änderung: **faz.net**, **focus.de**, **golem.de**, **handelsblatt.com**, **heise.de**, **ifun.de**, **iphone-ticker.de**, **lto.de**, **macrumors.com**, **mydealz.de**, **myhermes.de**.
+
 ## [2026-12-14] - Rotierender Wartungs-Check (KW 51): tracker.gg Sponsoren-Leiste
 
 Wöchentlicher Rotations-Audit (KW 51, Bucket-Index 1): sz-magazin.sueddeutsche.de, tarnkappe.info, taz.de, tracker.gg, wikipedia.org, amazon.de, androidauthority.com, buffed.de, computerbase.de, derstandard.at, derstandard.de – jeweils Startseite und aktuelle Artikel-/Produktseite gegen das DOM geprüft, Regeln einzeln auf Treffer getestet.

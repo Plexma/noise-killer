@@ -629,6 +629,9 @@ www.gamestar.de##div.teaser > div.row:has(a[data-label="info.spiel.button.preisv
 ! Hinzugefügt 2026-10-02: Kommentar-Zähler-Links an Teasern (a[href$=".html#comments"], Startseite 114 Treffer;
 !   a[href="#comments"] greift dort nicht)
 www.gamestar.de##a[href$=".html#comments"]
+! BUGFIX 2026-12-21 (Rotations-Audit KW 52): „GameStar bei Google bevorzugen"-Link in der
+!   Artikel-Byline-Zeile (a.seo-preference) war ungeblockt (Eigenwerbung)
+www.gamestar.de##a[href*="google.com/preferences/source"]
 
 ! --------------------------------------------------------------------------
 ! Golem
