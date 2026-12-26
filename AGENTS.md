@@ -32,9 +32,15 @@ Kommentarbereiche und Social-Bars entfernen – ohne Inhalt zu beschädigen.
     Beispiel: `--notes "## [2026-03-17] - Deutschlandfunk hinzugefügt\n\n### Hinzugefügt\n- ..."`
 
     Versionierung (Semantic Versioning):
-    - Patch +0.0.1 = Bugfixes an bestehenden Filtern (v1.0.1, v1.0.2...)
-    - Minor +0.1.0 = Neue Domain hinzugefügt (v1.1.0, v1.2.0...)
-    - Major +1.0.0 = Mehrere Domains gleichzeitig oder umfangreiche Überarbeitungen (v2.0.0, v3.0.0...)
+    - Patch +0.0.1 = Bugfix, Regel-Bereinigung oder Änderung an nur 1 Domain (v1.0.1, v1.0.2...)
+    - Minor +0.1.0 = Neue Domain oder mehrere Audit-Fixes (v1.1.0, v1.2.0...)
+    - Major +1.0.0 = Nur strukturelle Umbauten oder Breaking Changes (v2.0.0, v3.0.0...)
+    - Wöchentliche Rotations-Audits folgen denselben Stufen: Patch bei Fix an 1 Domain,
+      Minor bei mehreren Fixes
+    - Bestehende Tags werden nicht umgeschrieben (auch nicht `v25.0.1` nach `v26.0.0`)
+    - `! Version:` und `! Last modified:` in noise-killer.txt passend zum obersten
+      CHANGELOG-Eintrag pflegen (Überschrift enthält `vX.Y.Z`); Prüfung:
+      `python3 scripts/check_list.py`
     - Aktuelle Versionsnummer immer aus dem letzten Git-Tag lesen: `git describe --tags --abbrev=0`
 
 ## Schreibweise und Formatierung von Domains
@@ -61,6 +67,11 @@ In CHANGELOG.md, Release Notes und Kommentaren in noise-killer.txt gilt:
 - Den eigentlichen Artikeltext
 - Artikel-Pagination (nächste/vorherige Seite bei mehrseitigen Artikeln)
 - Inhaltsverzeichnis innerhalb eines Artikels
+
+Bewusste Ausnahmen auf Nutzerwunsch (nicht ändern, nicht erneut zur Prüfung vorschlagen):
+`dhl.de` (graue Stripe-Blöcke), `faz.net` (Artikel-Toolbar oben), `heise.de` (Service-Box
+im Artikelkopf), `lto.de` (Leiste Drucken/Senden/Zitieren), `spiegel.de` (Feature-Bar
+außer „Artikel verschenken").
 
 ## Immer entfernen – auf jeder Seite
 Diese Elemente sind grundsätzlich Noise und sollen auf jeder Seite blockiert werden,

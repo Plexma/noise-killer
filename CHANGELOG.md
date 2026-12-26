@@ -1,3 +1,17 @@
+## [2026-12-26] - v30.1.0: Regelbereinigung und Qualitätslauf
+
+### Behoben
+- **sueddeutsche.de**: Ausschluss der Teilen-/Feedback-Toolbar nutzt statt einer CSS-Hash-Klasse das enthaltene `aside[data-testid="toolbar-bottom"]`.
+- **spiegel.de**: Fallback für „Mehr lesen über" kommt ohne Umlaut in `:has-text()` aus.
+
+### Entfernt
+- **sportschau.de**: `div.copytext__audio` als Sicherheitsbereinigung entfernt (Verdacht auf Audio-Player-Overblocking, 0 Treffer auf Startseite, Podcast-/Audio-Seiten und zwei Artikeln).
+- **focus.de**, **tomsguide.com**, **wiwo.de**, **wowhead.com**, **stadt-bremerhaven.de**: je eine tote Altregel ohne Treffer entfernt.
+
+### Geändert
+- Domain-Blöcke alphabetisch sortiert, Standard-Header (Title, Version, Last modified, Expires, Homepage) ergänzt.
+- Neuer Konsistenz-Check `scripts/check_list.py`, läuft bei jedem Push und Pull Request.
+
 ## [2026-12-21] - Rotierender Wartungs-Check (KW 52): gamestar.de Google-Bevorzugen-Link
 
 Wöchentlicher Rotations-Audit (KW 52, Bucket-Index 2): faz.net, focus.de, gamestar.de, golem.de, handelsblatt.com, heise.de, ifun.de, iphone-ticker.de, lto.de, macrumors.com, mydealz.de, myhermes.de – jeweils aktueller Artikel bzw. Deal-Seite gegen das DOM geprüft, Regeln einzeln auf Treffer getestet.

@@ -8,7 +8,7 @@ Das eigentliche Problem moderner Nachrichtenseiten ist längst nicht mehr klassi
 
 **noise-killer** ist eine Adblock-Filterliste, die genau diesen Lärm beseitigt. Entstanden aus dem Wunsch, Nachrichtenartikel einfach ungestört lesen zu können, wurde die Liste mit der Zeit um weitere störende Elemente und auch abseits von reinen Nachrichtenseiten erweitert – Footer, Social-Bars, Teaser –, die auf Seiten nichts verloren haben, wenn man nur den Content möchte. Dabei gilt: Seiten werden entschlackt, nicht kaputt gemacht. Bilder, Videos, Audio-Player und alle anderen Medieninhalte, die zum Artikel gehören, bleiben selbstverständlich unangetastet – genau wie der gesamte Artikeltext und alle Funktionen.
 
-Kompatibel mit **uBlock Origin**, **AdBlock Plus**, **AdGuard**, **Brave** und **Vivaldi** – jeweils auf Desktop und Mobile. Grundsätzlich funktioniert die Liste mit jedem Browser oder Adblocker, der das Adblock-Filterlistenformat (ABP-Syntax) verarbeiten kann.
+Kompatibel mit **uBlock Origin**, **AdBlock Plus**, **AdGuard**, **Brave** und **Vivaldi (mit Extension)** – jeweils auf Desktop und Mobile. Grundsätzlich funktioniert die Liste mit jedem Browser oder Adblocker, der das Adblock-Filterlistenformat (ABP-Syntax) verarbeiten kann.
 
 > Hobbyprojekt, gepflegt per Vibe Coding mit [Claude](https://claude.ai).
 
@@ -36,7 +36,7 @@ Kompatibel mit **uBlock Origin**, **AdBlock Plus**, **AdGuard**, **Brave** und *
 
 ## Unterstützte Seiten
 
-*Letzter vollständiger Audit: 2026-10-02 – 54 von 55 Domains auf Startseite **und** Artikelseite gegen das DOM geprüft; nur my.dpd.de war nicht prüfbar (Sendungsnummer/Login nötig, Details im CHANGELOG).*
+*Letzter vollständiger Audit: 2026-10-02 – 54 von 55 Domains auf Startseite **und** Artikelseite gegen das DOM geprüft; nur my.dpd.de war nicht prüfbar (Sendungsnummer/Login nötig, Details im CHANGELOG). Artikel-Vollaudit: 2026-11-02. Aktueller Stand: 2026-12-26 (Regelbereinigung; letzter Rotations-Audit 2026-12-21, KW 52).*
 
 **Legende:** 📰 Artikelempfehlungen · 📬 Newsletter-Box · 💬 Kommentare · 🔗 Social-/Share-Leiste · 🦶 Footer · 📢 Eigenwerbung/Teaser · 🛍️ Affiliate/Shop-Links · 🪧 Banner/Overlays · 🏷️ Tag-Listen
 
@@ -133,3 +133,5 @@ https://raw.githubusercontent.com/Plexma/noise-killer/main/noise-killer.txt
 
 Neue Domain? Kaputten Filter entdeckt? Pull Requests sind willkommen.
 Bitte Selektoren so spezifisch wie nötig formulieren und CSS-Hash-Klassen sowie positionale Selektoren vermeiden.
+
+Wenige Regeln nutzen als Ausnahme `:has-text()` oder `:style()`. Diese erweiterte Syntax wertet nicht jeder Blocker aus; reine CSS-Selektoren haben deshalb Vorrang.
