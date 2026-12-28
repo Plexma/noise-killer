@@ -70,8 +70,8 @@ Kompatibel mit **uBlock Origin**, **AdBlock Plus**, **AdGuard**, **Brave** und *
 | myhermes.de | 🦶 |
 | n-tv.de | 🔗 📰 📢 🦶 |
 | ndr.de | 🔗 📢 🦶 |
-| nytimes.com | 📰 🦶 |
-| pcgameshardware.de | 💬 📢 🛍️ 🦶 |
+| nytimes.com | 💬 📰 📢 🦶 |
+| pcgameshardware.de | 💬 📰 📢 🛍️ 🦶 |
 | raider.io | 📢 🪧 🦶 |
 | rbb24.de | 💬 🔗 📰 📬 📢 🏷️ 🦶 |
 | spiegel.de | 📰 📬 🔗 📢 🛍️ 🦶 |
@@ -84,7 +84,7 @@ Kompatibel mit **uBlock Origin**, **AdBlock Plus**, **AdGuard**, **Brave** und *
 | sz-magazin.sueddeutsche.de | 📰 🦶 |
 | t-online.de | 📰 📢 🦶 |
 | tagesschau.de | 💬 📢 🦶 |
-| tagesspiegel.de | 💬 📰 📢 🪧 🦶 |
+| tagesspiegel.de | 💬 📰 📬 📢 🪧 🦶 |
 | tarnkappe.info | 📬 📢 🦶 |
 | taz.de | 📢 🪧 🦶 |
 | theverge.com | 💬 📰 📬 📢 🛍️ 🪧 🦶 |

@@ -1,6 +1,6 @@
 ! Title: noise-killer
-! Version: 30.1.0
-! Last modified: 2026-12-26
+! Version: 30.2.0
+! Last modified: 2026-12-28
 ! Expires: 7 days
 ! Homepage: https://github.com/Plexma/noise-killer
 ! ==========================================================================
@@ -14,6 +14,7 @@
 !   2026-11-02 Vollaudit (Artikel)
 !   2026-12-21 Rotations-Audit KW 52
 !   2026-12-26 Regelbereinigung / Qualitätslauf
+!   2026-12-28 Rotations-Audit KW 53
 ! ==========================================================================
 
 ! --------------------------------------------------------------------------
@@ -991,6 +992,11 @@ www.nytimes.com##section[data-testid="recirculation-placeholder"]
 www.nytimes.com##article#story > div:has(> div > section#styln-guide)
 www.nytimes.com##nav#site-index
 www.nytimes.com##footer
+! Hinzugefügt: 2026-12-28 (Rotations-Audit KW 53): Kommentar-Button in der Artikel-Toolbar (Teilen/Merken
+!   bleiben) und Google-Preferred-Source-Hinweis unter dem Artikelkopf. inline-interactive trägt auch
+!   redaktionelle Grafiken, daher über den Google-Link eingeschränkt.
+www.nytimes.com##button[data-testid="comment-button-header"]
+www.nytimes.com##[data-testid="inline-interactive"]:has(a[href*="google.com/preferences/source"])
 
 ! --------------------------------------------------------------------------
 ! PC Games Hardware
@@ -1010,7 +1016,17 @@ www.nytimes.com##footer
 www.pcgameshardware.de##div.commentIcon
 www.pcgameshardware.de###comment
 www.pcgameshardware.de##aside.column.right
-www.pcgameshardware.de##aside.innerArticleModule
+! BUGFIX 2026-12-28: Overblocking behoben – aside.innerArticleModule traf auch den Meinungskasten der
+!   Redaktion (.editorOpinion) und das Testfazit mit Vor-/Nachteilen (.rtgBoxWrapper). Beide
+!   ausgenommen, im Testfazit nur die Shop-Teile geblockt.
+www.pcgameshardware.de##aside.innerArticleModule:not(.editorOpinion):not(.rtgBoxWrapper)
+www.pcgameshardware.de##aside.rtgBoxWrapper div.shopRecCt
+www.pcgameshardware.de##aside.rtgBoxWrapper div.shopsCt
+! BUGFIX 2026-12-28: Empfehlungsboxen im Artikel ("Außerdem beliebt bei PCGH-Lesern", Linkboxen) und der
+!   Footer, der jetzt ein echtes <footer>-Element ist, waren ungeblockt.
+www.pcgameshardware.de##aside.artTicker
+www.pcgameshardware.de##aside.linkboxContainer
+www.pcgameshardware.de##div.pageFrame > footer
 www.pcgameshardware.de##aside.rec_box_bottom
 www.pcgameshardware.de##div.header2.footer3
 www.pcgameshardware.de##ul.rowAlt.footer2
@@ -1346,6 +1362,9 @@ www.startpage.com##.serp-result-preview
 www.startpage.com##div.result:has([data-identifier="affilizz-impression"])
 ! Hinzugefügt 2026-10-02: Firefox-Werbebanner auf der Ergebnisseite ("Deine Suche ist privat. Der Rest deines Browsers auch?")
 www.startpage.com##section.firefox-promo-banner
+! Hinzugefügt: 2026-12-28: Google-Werbeblöcke über und unter den Suchergebnissen (#gcsa-top, #gcsa-bottom,
+!   Iframes von /sp/afs/ads). Enthalten keine regulären Treffer (div.result).
+www.startpage.com##div.gcsa-container
 
 ! --------------------------------------------------------------------------
 ! SteamDB
@@ -1574,7 +1593,11 @@ www.tagesspiegel.de###sitefooter-container
 ! BUGFIX 2026-09-13: aside war zu generisch und versteckte auch aside[data-qa-hook=
 !   "story-infobox"] - eine legitime Fakten-Box im Artikeltext (z.B. Kosten-Aufstellung).
 !   Die Noise-Aside trägt data-qa-hook="story-related-content-list".
-www.tagesspiegel.de##aside:not([data-qa-hook="story-infobox"])
+! BUGFIX 2026-12-28: Auch mit dieser Ausnahme traf die Regel noch Personenkästen im Artikel (Foto und
+!   ein Satz zum zitierten Experten). Jetzt nur noch Empfehlungs- und Newsletter-Boxen gezielt. Kästen zu
+!   Tagesspiegel-Autoren haben dasselbe Markup und bleiben deshalb bewusst sichtbar.
+www.tagesspiegel.de##aside[data-qa-hook^="story-related-content"]
+www.tagesspiegel.de##aside[data-qa-hook="story-newsletter"]
 www.tagesspiegel.de##button[data-gtm-class="open-community"]
 ! BUGFIX 2026-08-08: footer ersatzlos entfernt. Auf der Startseite 98 Treffer,
 !   97 davon die Teaser-Bylines ("Von Pascal Bartosz | 0 Kommentare", 320–435px

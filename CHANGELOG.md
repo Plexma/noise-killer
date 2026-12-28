@@ -1,3 +1,22 @@
+## [2026-12-28] - v30.2.0: Rotierender Wartungs-Check (KW 53): 4 Domains nachgebessert
+
+Wöchentlicher Rotations-Audit (KW 53, Bucket-Index 3): stadt-bremerhaven.de, startpage.com, steamdb.info, sueddeutsche.de, sz-magazin.sueddeutsche.de, t-online.de, tagesschau.de, tagesspiegel.de, tarnkappe.info, taz.de, theverge.com, tomsguide.com. Zusätzlich nachgeholt, weil sie durch wechselnde Sortierung aus der Rotation gefallen waren: n-tv.de, ndr.de, nytimes.com, pcgameshardware.de, rbb24.de, spiegel.de, sportschau.de.
+
+### Behoben – Overblocking
+- **tagesspiegel.de**: Personenkästen im Artikel (Foto und ein Satz zum zitierten Experten) sind wieder sichtbar. Geblockt werden nur noch Empfehlungs- und Newsletter-Boxen. Kästen zu Autoren haben dasselbe Markup und bleiben deshalb ebenfalls sichtbar.
+- **pcgameshardware.de**: Meinungskasten der Redaktion und Testfazit mit Vor- und Nachteilen sind wieder sichtbar. Im Testfazit bleiben die Shop-Links geblockt.
+
+### Behoben – Underblocking (fehlender Filter)
+- **pcgameshardware.de**: Empfehlungsboxen im Artikel („Außerdem beliebt bei PCGH-Lesern", Linkboxen) und der neue Footer.
+- **nytimes.com**: Kommentar-Button in der Artikel-Toolbar und Hinweis „Add The New York Times as a preferred source on Google".
+
+### Hinzugefügt
+- **startpage.com**: Google-Werbeblöcke über und unter den Suchergebnissen (`div.gcsa-container`).
+
+### Hinweise
+- Sauber, keine Änderung: **stadt-bremerhaven.de**, **steamdb.info**, **sueddeutsche.de**, **t-online.de**, **tagesschau.de**, **tarnkappe.info**, **taz.de**, **theverge.com**, **tomsguide.com**, **n-tv.de**, **ndr.de**, **rbb24.de**, **spiegel.de**, **sportschau.de**.
+- Weiterleitung: **sz-magazin.sueddeutsche.de** (leitet wie dokumentiert auf sueddeutsche.de/magazin um).
+
 ## [2026-12-26] - v30.1.0: Regelbereinigung und Qualitätslauf
 
 ### Behoben

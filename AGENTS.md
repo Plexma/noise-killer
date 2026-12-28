@@ -71,7 +71,8 @@ In CHANGELOG.md, Release Notes und Kommentaren in noise-killer.txt gilt:
 Bewusste Ausnahmen auf Nutzerwunsch (nicht ändern, nicht erneut zur Prüfung vorschlagen):
 `dhl.de` (graue Stripe-Blöcke), `faz.net` (Artikel-Toolbar oben), `heise.de` (Service-Box
 im Artikelkopf), `lto.de` (Leiste Drucken/Senden/Zitieren), `spiegel.de` (Feature-Bar
-außer „Artikel verschenken").
+außer „Artikel verschenken"). Umgekehrt bleiben bei `tagesspiegel.de` die Personenkästen im
+Artikel sichtbar, auch wenn sie den Autor vorstellen: gleiches Markup wie bei zitierten Experten.
 
 ## Immer entfernen – auf jeder Seite
 Diese Elemente sind grundsätzlich Noise und sollen auf jeder Seite blockiert werden,
